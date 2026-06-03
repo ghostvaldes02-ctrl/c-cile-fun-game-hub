@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>DEVINETTE 🤐</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- AUDIO avec les nouveaux liens -->
+<audio id="musicJeu" loop preload="auto">
+  <source src="https://files.catbox.moe/wrvt0p.aac" type="audio/aac">
+</audio>
+<audio id="victoireSon" preload="auto">
+  <source src="https://files.catbox.moe/xu2ki7.aac" type="audio/aac">
+</audio>
+<audio id="musicDefaite" preload="auto">
+  <source src="https://files.catbox.moe/w3ytb3.aac" type="audio/aac">
+</audio>
+
+<!-- PAGE NIVEAU -->
+<div id="niveauPage" class="container">
+  <h1>DEVINETTE 🤐</h1>
+  <p>Choisissez un niveau</p>
+  <button id="btnFacile" class="btn-niveau">🎯 Niveau Facile (1-5)</button>
+  <button id="btnDifficile" class="btn-niveau">🔥 Niveau Difficile (1-10)</button>
+</div>
+
+<!-- PAGE ACCUEIL -->
+<div id="accueil" class="container" style="display:none;">
+  <h1>DEVINETTE 🤐</h1>
+  <p>Bienvenue dans le jeu de devinette.<br>Essayez de trouver le nombre secret.</p>
+  <button id="jouerBtn">▶ JOUER</button>
+  <button id="changerNiveauBtn" class="secondary">🔄 Changer de niveau</button>
+</div>
+
+<!-- PAGE JEU -->
+<div id="jeu" class="container" style="display:none;">
+  <h1>DEVINETTE 🤐</h1>
+  <div class="stats">
+    <div>⭐ Score : <span id="score">0</span></div>
+    <div>⏳ Temps : <span id="temps">60</span></div>
+    <div>🎯 Essais : <span id="essais">2</span></div>
+    <div>🎚️ Niveau : <span id="niveauActuel">Facile</span></div>
+  </div>
+  <input type="number" id="nombre" placeholder="Entre 1 et 5" autocomplete="off">
+  <br><br>
+  <button id="verifierBtn">Vérifier</button>
+  <h2 id="resultat"></h2>
+</div>
+
+<!-- PAGE VICTOIRE -->
+<div id="victoirePage" class="container" style="display:none;">
+  <h1 class="animation">🏆 VICTOIRE</h1>
+  <p>FÉLICITATIONS !!!</p>
+  <button id="rejouerVictoireBtn">🔄 Recommencer</button>
+  <button id="accueilVictoireBtn">🏠 Accueil</button>
+</div>
+
+<!-- PAGE DEFAITE -->
+<div id="defaitePage" class="container" style="display:none;">
+  <h1 class="animation">💀 DÉFAITE</h1>
+  <p id="nombreSecretTexte"></p>
+  <button id="rejouerDefaiteBtn">🔄 Recommencer</button>
+  <button id="accueilDefaiteBtn">🏠 Accueil</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
